@@ -1,0 +1,1 @@
+{"version":3,"file":"user.js","sources":["D:/HbuilderX/HBuilderX.4.66.2025051912/HBuilderX/plugins/uniapp-cli-vite/uniPage:/cGFnZXMvQWdyZWVtZW50L3VzZXIudnVl"],"sourcesContent":["import MiniProgramPage from 'F:/智引医途 设计大赛/2024032089-参赛总文件夹/2024032089-02 素材与码源/前端代码/test/pages/Agreement/user.vue'\nwx.createPage(MiniProgramPage)"],"names":[],"mappings":";;;;;;;AACA,GAAG,WAAW,eAAe;"}

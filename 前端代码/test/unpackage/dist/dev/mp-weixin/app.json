@@ -1,0 +1,54 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/order/index",
+    "pages/user/index",
+    "pages/location/index",
+    "pages/ai/index",
+    "pages/ai/ailist",
+    "pages/examine/index",
+    "pages/examine/update",
+    "pages/Accompanying/index",
+    "pages/Registered/index",
+    "pages/Registered/warning",
+    "pages/MoreList/HospitalInformation",
+    "pages/MoreList/Location",
+    "pages/Agreement/user",
+    "pages/Agreement/article",
+    "pages/MoreList/Visualization",
+    "pages/MoreList/Encyclopedia",
+    "pages/user/login",
+    "pages/user/enroll"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#7A7E83",
+    "selectedColor": "#000000",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "static/首页.png",
+        "selectedIconPath": "static/首页选中.png",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/order/index",
+        "iconPath": "static/order.png",
+        "selectedIconPath": "static/order1.png",
+        "text": "订单"
+      },
+      {
+        "pagePath": "pages/user/index",
+        "iconPath": "static/我的.png",
+        "selectedIconPath": "static/我的 (1).png",
+        "text": "我的"
+      }
+    ]
+  },
+  "usingComponents": {}
+}

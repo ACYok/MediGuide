@@ -1,0 +1,1 @@
+<view class="content"><upload-demo wx:if="{{a}}" u-i="41136a4a-0" bind:__l="__l" u-p="{{a}}"></upload-demo></view>

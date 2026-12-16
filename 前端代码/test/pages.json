@@ -1,0 +1,192 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "uni-app",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/order/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "订单中心",
+				"navigationBarBackgroundColor" : "#FFFFFF"
+			}
+		},
+		{
+			"path" : "pages/user/index",
+			"style" : 
+			{
+
+				"navigationBarTitleText" : "个人中心",
+				"navigationBarBackgroundColor" : "#ffffff",
+				"navigationBarTextStyle": "black"
+				
+			}
+		},
+		{
+			"path" : "pages/location/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/ai/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/ai/ailist",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/examine/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/examine/update",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/Accompanying/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/Registered/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/Registered/warning",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/MoreList/HospitalInformation",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/MoreList/Location",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/Agreement/user",
+			"style" : 
+			{
+				"navigationBarTitleText" : "网上AI问诊用户协议",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/Agreement/article",
+			"style" : 
+			{
+				"navigationBarTitleText" : "网上AI问诊平台隐私条款",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/MoreList/Visualization",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/MoreList/Encyclopedia",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+		"path": "pages/user/login",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh" : false
+				
+			}
+		},
+		{
+			"path" : "pages/user/enroll",
+			"style" : 
+			{
+				"navigationBarTitleText" : "注册",
+				"enablePullDownRefresh" : false
+			}
+		}
+	],
+	// 底部导航栏
+	"tabBar": {
+		"color": "#7A7E83",
+		"selectedColor": "#000000",
+		"list": [{
+			"pagePath": "pages/index/index",
+			"iconPath": "static/首页.png",
+			"selectedIconPath": "static/首页选中.png",
+			"text": "首页"
+		}, {
+			"pagePath": "pages/order/index",
+			"iconPath": "static/order.png",
+			"selectedIconPath": "static/order1.png",
+			"text": "订单"
+		},{
+			"pagePath": "pages/user/index",
+			"iconPath": "static/我的.png",
+			"selectedIconPath": "static/我的 (1).png",
+			"text": "我的"
+		}]
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"easycom": {
+	        "autoscan": true,
+	        "custom": {
+	            "fui-(.*)": "@/components/firstui/fui-$1/fui-$1.vue"
+	        }
+	    },
+	"uniIdRouter": {}
+}

@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "navbar": "../../components/navbar/navbar",
+    "fui-button": "../../components/firstui/fui-button/fui-button",
+    "fui-icon": "../../components/firstui/fui-icon/fui-icon",
+    "fui-bottom-popup": "../../components/fui-bottom-popup/fui-bottom-popup"
+  }
+}

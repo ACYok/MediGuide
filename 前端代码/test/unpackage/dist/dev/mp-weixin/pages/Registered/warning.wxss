@@ -1,0 +1,10 @@
+
+.box.data-v-0b3f8059 {
+  display: flex;
+  flex-direction: column; /* 垂直排列子元素 */
+  align-items: center; /* 垂直居中 */
+  justify-content: center; /* 水平居中 */
+  /* align-items: flex-start; /* 顶部对齐 */ 
+  height: 500px;
+  background: linear-gradient(to bottom, #ffcc64, #ffffff);
+}

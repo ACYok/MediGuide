@@ -1,0 +1,6 @@
+{
+  "component": true,
+  "usingComponents": {
+    "xe-upload": "../uni_modules/xe-upload/components/xe-upload/xe-upload"
+  }
+}

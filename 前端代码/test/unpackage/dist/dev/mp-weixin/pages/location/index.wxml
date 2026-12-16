@@ -1,0 +1,1 @@
+<view><navbar wx:if="{{a}}" u-i="1021108b-0" bind:__l="__l" u-p="{{a}}"/></view>

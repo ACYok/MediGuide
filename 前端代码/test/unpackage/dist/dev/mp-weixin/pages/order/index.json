@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "订单中心",
+  "navigationBarBackgroundColor": "#FFFFFF",
+  "usingComponents": {
+    "uv-notice-bar": "../../uni_modules/uv-notice-bar/components/uv-notice-bar/uv-notice-bar",
+    "uv-tabs": "../../uni_modules/uv-tabs/components/uv-tabs/uv-tabs",
+    "uv-sticky": "../../uni_modules/uv-sticky/components/uv-sticky/uv-sticky",
+    "uv-empty": "../../uni_modules/uv-empty/components/uv-empty/uv-empty"
+  }
+}

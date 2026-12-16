@@ -1,0 +1,17 @@
+{
+  "navigationBarTitleText": "",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "fui-button": "../../components/firstui/fui-button/fui-button",
+    "fui-icon": "../../components/firstui/fui-icon/fui-icon",
+    "fui-bottom-popup": "../../components/fui-bottom-popup/fui-bottom-popup",
+    "fui-dialog": "../../components/firstui/fui-dialog/fui-dialog",
+    "navbar": "../../components/navbar/navbar",
+    "fui-list-cell": "../../components/firstui/fui-list-cell/fui-list-cell",
+    "fui-input": "../../components/firstui/fui-input/fui-input",
+    "uv-datetime-picker": "../../uni_modules/uv-datetime-picker/components/uv-datetime-picker/uv-datetime-picker",
+    "uv-radio": "../../uni_modules/uv-radio/components/uv-radio/uv-radio",
+    "uv-radio-group": "../../uni_modules/uv-radio/components/uv-radio-group/uv-radio-group",
+    "uv-modal": "../../uni_modules/uv-modal/components/uv-modal/uv-modal"
+  }
+}
