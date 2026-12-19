@@ -1,8 +1,10 @@
 # 智引医途 — 医疗导诊小程序
 
-基于 **uni-app（Vue 3 + Vite）** 开发的微信小程序，面向医院场景提供 AI 问诊、报告分析、就诊陪护、挂号跳转、医院信息等就医导诊服务。前端源码位于 `前端代码/test/`，当前仓库仅包含前端代码。
+基于 **uni-app（Vue 3 + Vite）** 开发的医疗导诊微信小程序，1 套代码可编译运行至微信小程序与 H5 双端。共 19 个页面与 3 个 tabBar 入口（首页、订单、我的），覆盖 AI 问诊与问诊记录、病例报告上传分析、就诊陪护预约、医院官方挂号页跳转、医院资讯 5 大核心就医模块，其中医院资讯包含医院介绍、位置、可视化与百科 4 个子页面。前端源码位于 `前端代码/test/`，当前仓库仅包含前端代码。
 
 ## 功能模块
+
+共 19 个页面与 3 个 tabBar 入口，覆盖以下 10 个功能模块：
 
 | 模块 | 目录 | 说明 |
 | --- | --- | --- |
@@ -25,7 +27,7 @@
   - **FirstUI**：`components/firstui/`，通过 `pages.json` 的 `easycom` 规则自动引入，`fui-*` 组件可直接使用
   - **uv-ui**：`uni_modules/uv-*`
   - **uni-ui**：`uni_modules/uni-*`
-- 自定义组件：`navbar`（自定义标题栏）、`wyb-button`、`cmd-progress`、`UploadDemo`
+- 自定义组件（5 个）：`navbar`（自定义标题栏）、`wyb-button`、`cmd-progress`、`UploadDemo`、`fui-bottom-popup`
 
 ## 目录结构
 
